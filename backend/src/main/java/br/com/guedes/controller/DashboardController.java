@@ -1,0 +1,30 @@
+package br.com.guedes.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import br.com.guedes.dto.DashboardResumoResponse;
+import br.com.guedes.service.DashboardService;
+
+/**
+ * Controller responsável pelo resumo do painel administrativo.
+ *
+ * Retorna indicadores como total de produtos, estoque e valor total.
+ */
+
+@RestController
+@RequestMapping("/api/dashboard")
+public class DashboardController {
+
+    private final DashboardService dashboardService;
+
+    public DashboardController(DashboardService dashboardService) {
+        this.dashboardService = dashboardService;
+    }
+
+    @GetMapping("/resumo")
+    public DashboardResumoResponse resumo() {
+        return dashboardService.obterResumo();
+    }
+}

@@ -1,0 +1,12 @@
+/* =========================================================
+   CONFIGURAÇÃO GLOBAL DO FRONTEND
+   Altere aqui a URL da API quando publicar o backend online.
+========================================================= */
+
+window.APP_CONFIG = {
+  API_BASE_URL: "http://localhost:8080/api",
+  WHATSAPP_NUMBER: "5561999990000",
+  MIN_ORDER_ITEMS: 10,
+  WHOLESALE_MIN_ITEMS: 20,
+  WHOLESALE_DISCOUNT: 0.10
+};
